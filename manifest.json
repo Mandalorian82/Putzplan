@@ -1,1 +1,1 @@
-{"name": "Reiat9", "short_name": "Reiat9", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#4D7CFF", "theme_color": "#4D7CFF", "icons": [{"src": "reiat9-icon.png", "sizes": "512x512", "type": "image/png"}]}
+{"name": "reiat9.", "short_name": "reiat9.", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#4D7CFF", "theme_color": "#4D7CFF", "icons": [{"src": "reiat9-icon.png?v=16", "sizes": "512x512", "type": "image/png"}]}
